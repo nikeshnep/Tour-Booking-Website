@@ -1,0 +1,164 @@
+body {
+    margin: 0;
+    padding: 0;
+    color: #ccc;
+    background-color: aliceblue;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100%;
+    background-color: #333;
+    position: fixed;
+}
+
+.logo {
+    width: 70px; 
+    height: 70px; 
+    padding: 10px;
+    margin-left: 60px;
+}
+
+.sidebar-menu {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    padding: 25px 15px;
+}
+
+.sidebar-menu li a {
+    text-decoration: none;
+    color: #fff;
+    display: block;
+}
+
+.sidebar-menu li a:hover {
+    background-color: #555;
+}
+
+.header {
+    height: 100px;
+    background-color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.header h1 {
+    margin-left: 240px;
+}
+
+.logout-btn {
+    color: white;
+    text-decoration: none;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 40px;
+    margin: 20px;
+    flex: 1;
+    min-width: 200px;
+    max-width: calc(50% - 40px);
+    text-align: center;
+    background-color: rgb(196, 39, 39);
+    font-size: 20px;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 1024px) {
+    .header h1 {
+        margin-left: 220px;
+    }
+
+    .card-container {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .logo {
+        margin: 0 auto;
+    }
+
+    .sidebar-menu {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    .sidebar-menu li {
+        padding: 10px;
+    }
+
+    .header {
+        height: auto;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .header h1 {
+        margin: 0;
+        margin-bottom: 10px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .logout-btn {
+        margin: 0 auto;
+    }
+
+    .card-container {
+        margin: 0;
+    }
+
+    .card {
+        margin: 10px;
+        flex: 1;
+        max-width: calc(100% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar-menu {
+        flex-direction: column;
+    }
+
+    .sidebar-menu li {
+        padding: 15px;
+    }
+
+    .header {
+        padding: 10px;
+    }
+
+    .header h1 {
+        font-size: 1.5rem;
+    }
+
+    .card {
+        padding: 20px;
+        font-size: 1rem;
+    }
+}

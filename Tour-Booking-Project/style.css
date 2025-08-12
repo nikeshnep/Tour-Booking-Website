@@ -1,0 +1,217 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    border: none;
+}
+.header {
+    background-color: #19dcf2;
+    color: #fff;
+    padding: 10px 20px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.nav {
+    list-style-type: none;
+    margin: 5px;
+}
+.nav li {
+    display: inline;
+    margin-right: 30px;
+}
+
+.nav li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 30px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    
+}
+.nav li a:hover {
+    background-color: #007bff;
+}
+.login {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border-radius: 5px;
+}
+.logo {
+    width: 60px; 
+    height: 60px; 
+}
+.menu-btn {
+    cursor: pointer;
+    display: none;
+}
+
+.btn-line {
+    width: 30px;
+    height: 3px;
+    background-color: #fff;
+    margin: 5px;
+}
+.footer{
+    background-color: #19dcf2;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.footer .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 3rem;
+    padding-top: 10px;
+}
+.footer .box-container .box h3{
+    font-size: 15px;
+    padding-bottom: 10px;
+    padding-left: 100px;
+}
+.footer .box-container .box a{
+    text-decoration: none;
+    font-size: 15px;
+    padding-bottom: 10px;
+    display: block;
+    color: #cc22ed;
+    transition: linear;
+}
+.footer .box-container .box a:hover {
+    padding-left: 10px;
+}
+.footer .box-container .box a i{
+    padding-left: 100px;
+    margin-right: 5px;
+}
+.footer .copy{
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    border-top: 1px solid white;
+}
+.custom-image{
+    height: 400px;
+    width: 100%;
+}  
+.box1{
+    background-color: #ccc;
+}
+.box1 h1{
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+.box1 p{
+    padding-bottom: 20px;
+}
+.package-list {
+    background-color: #021a34;
+}
+.h-container {
+    margin-bottom: 20px;
+    text-align: center;
+}
+.h-container h2{
+    color: white;
+    padding-top: 15px;
+}
+.c-container {
+    display: flex;
+    align-items: center;
+}
+.column {
+    display: flex;
+    flex-direction: column;
+    flex: 50%;
+    max-width: 50%;
+}
+.column a{
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 10px;
+    margin-left: 20px; 
+}
+
+.card-box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #007bff;
+    padding: 20px;
+}
+.card-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.card {
+    flex: 1 30% 30%;
+    max-width: 400px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 30px;
+    overflow: hidden;
+    height: 300px;
+}
+.card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+.package {
+    padding: 20px;
+    color: white;
+}
+.package p {
+    margin-bottom: 5px;
+}
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+@media (max-width: 768px) {
+    body {
+        padding: 0 20px; 
+    }
+    .ul nav {
+        flex-direction: column; 
+        position: absolute;
+        width: 100%; 
+    }
+    .nav li {
+        display: none;
+
+        
+    }
+    .menu-btn {
+        display: block;
+    }    
+    .card {
+        width: calc(50% - 10px);
+    }
+    .footer .box-container .box {
+        width: 100%;
+    }
+}
+
+.a{
+    text-decoration: none;
+}
+
+    
+
+
+
